@@ -1,0 +1,15 @@
+# Jupyter auto-save folder
+.ipynb_checkpoints/
+
+# Word temporary lock files (created while report.docx is open)
+~$*.docx
+
+# Python cache
+__pycache__/
+
+# video_of_finger.MOV is ~112 MB; GitHub rejects single files over 100 MB,
+# so it is kept out of the repository (each member keeps a local copy in data/)
+data/video_of_finger.MOV
+
+# macOS metadata from the Moodle zip
+__MACOSX/
