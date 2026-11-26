@@ -17,7 +17,7 @@ Heart-rate estimation from (A) an optical sensor signal and (B) a smartphone vid
 | Name | GitHub username |
 |------|-----------------|
 | Jiakai Li | LIJIAKAI414 |
-|  |  |
+| Yikang Zhang | Jayk111-a |
 |  |  |
 |  |  |
 |  |  |
