@@ -18,9 +18,9 @@ Heart-rate estimation from (A) an optical sensor signal and (B) a smartphone vid
 |------|-----------------|
 | Jiakai Li | LIJIAKAI414 |
 | Yikang Zhang | Jayk111-a |
-|  |  |
-|  |  |
-|  |  |
+| Yancheng Wu | wyancheng-06 |
+| Yixin Ren | Yixin-Ren |
+| Huang Wu | whh07911 |
 
 ## Data
 `video_of_finger.MOV` (~112 MB) is larger than GitHub's 100 MB file limit, so it is not stored in this repository.
