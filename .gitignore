@@ -13,3 +13,6 @@ data/video_of_finger.MOV
 
 # macOS metadata from the Moodle zip
 __MACOSX/
+
+# VS Code local settings (machine-specific Python path)
+.vscode/
